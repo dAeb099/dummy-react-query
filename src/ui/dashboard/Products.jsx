@@ -19,8 +19,6 @@ const Products = () => {
     }
   });
 
-  console.log(data);
-
   if (isPending) return <h1 className="text-4xl">Loading...</h1>;
   if (isError) return <h1>Error occured while fetching products: {error}</h1>;
   if (isSuccess)
